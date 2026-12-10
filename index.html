@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
 <title>Sallia Thorne — Dark Romance</title>
 <meta name="description" content="Sallia Thorne writes possessive billionaire, small-town protective, and mafia dark romance. Start with Claimed — Book 1 of Under His Control, 99¢ and free in Kindle Unlimited." />
@@ -12,20 +12,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --bg:#f7f2e9; --surface:#fffdf8; --surface2:#efe7d8;
-    --ink:#211a12; --muted:#6b5d49; --line:#ddd0ba;
-    --gold:#966f1e; --gold-bright:#b98a2e; --accent:#7a1f1f;
+    --bg:#12100d; --surface:#1b1712; --surface2:#241e16;
+    --ink:#f0e7d5; --muted:#b3a488; --line:#3a3122;
+    --gold:#c9a86a; --gold-bright:#e0c07c; --accent:#d08a8a;
     --night:#100d0a; --night2:#1a1510; --cream:#f3ead9; --cream-dim:#e8dcc0;
     --radius:14px;
-    color-scheme: light;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#12100d; --surface:#1b1712; --surface2:#241e16;
-      --ink:#f0e7d5; --muted:#b3a488; --line:#3a3122;
-      --gold:#c9a86a; --gold-bright:#e0c07c; --accent:#d08a8a;
-      color-scheme: dark;
-    }
+    color-scheme: dark;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -94,7 +86,7 @@
   .filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}
   .chip{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-family:inherit;font-size:.9rem;cursor:pointer}
   .chip[aria-pressed="true"]{background:var(--night);color:var(--cream);border-color:var(--night)}
-  @media (prefers-color-scheme: dark){ .chip[aria-pressed="true"]{background:var(--gold);color:#14100a;border-color:var(--gold)} }
+  .chip[aria-pressed="true"]{background:var(--gold);color:#14100a;border-color:var(--gold)}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-bottom:12px}
   @media (max-width:900px){ .grid{grid-template-columns:repeat(3,1fr)} }
   @media (max-width:640px){ .grid{grid-template-columns:repeat(2,1fr);gap:14px} }
@@ -157,6 +149,8 @@
   footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
   footer a{padding:6px 2px;display:inline-block}
   .adult{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:2px 9px;font-weight:600;color:var(--ink)}
+  .hero-arc{margin-top:18px;font-size:1rem;color:var(--cream-dim)}
+  .hero-arc a{color:var(--gold-bright)}
 </style>
 </head>
 <body>
@@ -170,6 +164,7 @@
       <a href="#vitale">Vitale</a>
       <a href="#black-gold-barons">Black Gold Barons</a>
       <a href="#free-chapter">Free Chapter</a>
+      <a href="arc.html">Advance Copy</a>
     </nav>
   </div>
 </header>
@@ -188,6 +183,7 @@
           <a class="btn btn-gold" href="https://www.amazon.com/dp/B0G7MRXQXF" target="_blank" rel="noopener">Start with Claimed — 99¢</a>
           <a class="btn btn-ghost" href="#free-chapter">Get Chapter 1 free</a>
         </div>
+        <p class="hero-arc">Coming soon: <a href="arc.html">The Oathbreaker&rsquo;s Bargain</a> &mdash; <a href="arc.html">get your advance copy</a></p>
         <p class="fineprint">Claimed is Book 1 of Under His Control · Free in Kindle Unlimited</p>
         <p class="hero-count">Explore 16 books across four series</p>
       </div>

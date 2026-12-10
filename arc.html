@@ -9,20 +9,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <style>
   :root{
-    --bg:#f7f2e9; --surface:#fffdf8; --surface2:#efe7d8;
-    --ink:#211a12; --muted:#6b5d49; --line:#ddd0ba;
-    --gold:#966f1e; --gold-bright:#b98a2e; --accent:#7a1f1f;
+    --bg:#12100d; --surface:#1b1712; --surface2:#241e16;
+    --ink:#f0e7d5; --muted:#b3a488; --line:#3a3122;
+    --gold:#c9a86a; --gold-bright:#e0c07c; --accent:#d08a8a;
     --night:#100d0a; --night2:#1a1510; --cream:#f3ead9; --cream-dim:#e8dcc0;
     --radius:14px;
-    color-scheme: light;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#12100d; --surface:#1b1712; --surface2:#241e16;
-      --ink:#f0e7d5; --muted:#b3a488; --line:#3a3122;
-      --gold:#c9a86a; --gold-bright:#e0c07c; --accent:#d08a8a;
-      color-scheme: dark;
-    }
+    color-scheme: dark;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -94,7 +86,7 @@
   .filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}
   .chip{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-family:inherit;font-size:.9rem;cursor:pointer}
   .chip[aria-pressed="true"]{background:var(--night);color:var(--cream);border-color:var(--night)}
-  @media (prefers-color-scheme: dark){ .chip[aria-pressed="true"]{background:var(--gold);color:#14100a;border-color:var(--gold)} }
+  .chip[aria-pressed="true"]{background:var(--gold);color:#14100a;border-color:var(--gold)}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-bottom:12px}
   @media (max-width:900px){ .grid{grid-template-columns:repeat(3,1fr)} }
   @media (max-width:640px){ .grid{grid-template-columns:repeat(2,1fr);gap:14px} }

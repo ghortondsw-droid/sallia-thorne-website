@@ -6,6 +6,14 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:,">
 <title>The World of the Oathbreaker — Sallia Thorne</title>
+<link rel="canonical" href="https://salliathorne.com/world.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sallia Thorne">
+<meta property="og:title" content="The World of the Oathbreaker — Sallia Thorne">
+<meta property="og:description" content="Enter the courts of Veyl: Chains, Ashes, and Mirrors. The rules of bargains, Mira's memory ledger, and the complete Oathbreaker Trilogy in Kindle Unlimited.">
+<meta property="og:url" content="https://salliathorne.com/world.html">
+<meta property="og:image" content="https://salliathorne.com/images/oathbreakers-bargain.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Enter the courts of Veyl: the Court of Chains, the Court of Ashes, and the Court of Mirrors. The rules of bargains, Mira's memory ledger, and the complete Oathbreaker Trilogy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,6 +146,10 @@ section{padding:84px 0 8px}
 .ledger .price p{color:var(--cream)}
 .ledger .price p::before{content:"— ";color:var(--gold)}
 .ledger-note{text-align:center;color:var(--faint);font-style:italic;font-family:"Cormorant Garamond",serif;font-size:1.1rem;margin:22px auto 0;max-width:58ch}
+.ledger-gate{text-align:center;margin:0 auto 30px}
+.ledger-gate button.btn{font-family:"Jost",sans-serif;cursor:pointer}
+.ledger-gate-note{color:var(--muted);font-style:italic;font-family:"Cormorant Garamond",serif;font-size:1.08rem;margin:16px auto 0;max-width:52ch}
+[hidden]{display:none!important}
 
 /* quiz */
 .quiz{background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);padding:48px 34px;text-align:center}
@@ -341,8 +353,8 @@ footer .site-links a:hover{color:var(--gold-bright)}
       </div>
       <div class="rule">
         <div class="num">Rule the Second</div>
-        <h3>Writing binds nothing</h3>
-        <p>Contracts, signatures, sealed parchment — decoration. Bargains live in the <b>spoken word</b>, which is exactly why Mira is so dangerous: she breaks them by speaking, too.</p>
+        <h3>A bargain binds when spoken</h3>
+        <p>Bargains live in the <b>spoken word</b> — which is exactly why Mira is so dangerous: she breaks them by speaking, too. Writing can still guard what a bargain means; Theron wrote protection into the debt, and the words he chose matter.</p>
       </div>
       <div class="rule">
         <div class="num">Rule the Third</div>
@@ -373,10 +385,14 @@ footer .site-links a:hover{color:var(--gold-bright)}
     <div class="sec-head">
       <p class="kicker">What it takes from her</p>
       <h2>Mira's memory ledger</h2>
-      <p>Every breaking is entered here. No spoilers beyond the price — but the price is the story.</p>
+      <p>Every breaking is entered here — sealed, because what she pays is part of the suspense. Open it only if you've finished the trilogy, or you're willing to know.</p>
     </div>
     <div class="chain" aria-hidden="true"><span></span></div>
-    <div class="ledger" role="table" aria-label="Mira's memory ledger, book by book">
+    <div class="ledger-gate">
+      <button type="button" class="btn ghost" id="ledger-toggle" aria-expanded="false" aria-controls="ledger-panel">Reveal book-by-book spoilers</button>
+      <p class="ledger-gate-note">The map and the court quiz stay open to everyone. This page of the ledger is yours to choose.</p>
+    </div>
+    <div class="ledger" id="ledger-panel" hidden role="table" aria-label="Mira's memory ledger, book by book">
       <div class="ledger-row head" role="row">
         <div role="columnheader">The book</div>
         <div role="columnheader">What she breaks</div>
@@ -467,10 +483,21 @@ footer .site-links a:hover{color:var(--gold-bright)}
     </nav>
     <p class="small">The World of the Oathbreaker · <a href="https://salliathorne.com">salliathorne.com</a></p>
   </div>
-</footer>
+<p style="text-align:center;letter-spacing:.15em;text-transform:uppercase;font-size:12px"><a href="https://www.tiktok.com/@salliathorne" style="color:#c9a86a">TikTok</a> · <a href="https://www.instagram.com/salliathorne/" style="color:#c9a86a">Instagram</a> · <a href="https://www.facebook.com/profile.php?id=61585240502723" style="color:#c9a86a">Facebook</a></p></footer>
 
 <script>
 (function(){
+  var ledgerToggle = document.getElementById('ledger-toggle');
+  var ledgerPanel = document.getElementById('ledger-panel');
+  if (ledgerToggle && ledgerPanel) {
+    ledgerToggle.addEventListener('click', function(){
+      var open = ledgerToggle.getAttribute('aria-expanded') === 'true';
+      ledgerToggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ledgerPanel.hidden = open;
+      ledgerToggle.textContent = open ? 'Reveal book-by-book spoilers' : 'Hide book-by-book spoilers';
+    });
+  }
+
   var results = {
     chains: {
       court: "The Court of Chains",
